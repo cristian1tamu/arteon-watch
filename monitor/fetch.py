@@ -125,7 +125,7 @@ class Client:
                 if exc.status == 404:
                     self.robots[origin] = ""
                 else:
-                    raise FetchError("robots.txt could not be verified") from exc
+                    raise FetchError(f"robots.txt could not be verified: {exc}") from exc
         allowed, delay = robots_policy(self.robots[origin], url)
         if not allowed:
             raise FetchError("Blocked by robots.txt")

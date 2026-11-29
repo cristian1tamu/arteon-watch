@@ -49,6 +49,8 @@ The conditional HVAC VIN has a dedicated Flow Volvo Greensboro detail source, so
 
 ## Validation limits
 
-The automated suite covers parser regression from reduced real priority-listing data; deduplication; per-source price changes; missing prices; failed/removed/reappearing listings; missing inventory; wrong-VIN redirects; CPO scoping; exclusions; public-URL/robots checks; dashboard selection; HTML escaping; and Texas tax math.
+The automated suite covers parser regression from reduced real priority-listing data; deduplication; per-source price changes; missing prices; failed/removed/reappearing listings; missing inventory; wrong-VIN redirects; CPO scoping; exclusions; public-URL/robots checks; dashboard selection; HTML escaping; and Texas tax math. All 39 tests also passed on a real GitHub-hosted Actions runner.
+
+The first successful Actions monitoring job retrieved five observations, committed the database, and uploaded a Pages artifact. **Runner access differs from this development environment:** Tom Wood's primary site, several Dealer.com/Dealer Inspire sites, and the Hendrick group sitemap failed robots verification on the GitHub runner. The engine stopped those requests and preserved their earlier observations as stale. Chapman Volkswagen, Chapman BMW and Bayside remained retrievable. Source health records report the most recent runner result. This materially limits unattended coverage, including the Tom Wood priority VIN; do not equate a working local check with reliable hourly availability.
 
 The initial managed browser preview relay failed to start. Visual browser QA must be completed against the deployed Pages site after Pages is enabled; unit tests and successful live data retrieval alone do not establish a tested browser UI.

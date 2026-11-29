@@ -13,6 +13,18 @@
       "vin": "WVWTR7AN5PE016424"
     },
     {
+      "id": "tom-wood-group",
+      "name": "Tom Wood Honda group listing",
+      "url": "https://www.tomwoodhonda.com/viewdetails/cpo/wvwtr7an5pe016424/2023-volkswagen-arteon-4dr-car",
+      "kind": "listing",
+      "adapter": "generic",
+      "state": "IN",
+      "scope": "Syndicated dealer-group listing; physical selling location unverified",
+      "vin": "WVWTR7AN5PE016424",
+      "enabled": true,
+      "max_pages": 3
+    },
+    {
       "id": "chapman-priority",
       "name": "Chapman Volkswagen Scottsdale",
       "url": "https://www.chapmanvw.com/detail/cpo/2023/Volkswagen/Arteon/2261343A/CAV",
