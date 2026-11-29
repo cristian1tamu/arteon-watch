@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "id": "orland-inventory",
+      "name": "Volkswagen Orland Park",
+      "url": "https://www.vworland.com/llm/inventory/?type=used",
+      "state": "IL",
+      "kind": "inventory",
+      "adapter": "generic",
+      "enabled": true,
+      "max_pages": 10,
+      "scope": "Candidate inventory discovery; not yet production-validated"
+    },
+    {
+      "id": "tom-wood-group-discovery",
+      "name": "Tom Wood group inventory",
+      "url": "https://www.tomwoodhonda.com/inventory/used/volkswagen/arteon",
+      "state": "IN",
+      "kind": "inventory",
+      "adapter": "generic",
+      "enabled": true,
+      "max_pages": 10,
+      "scope": "Candidate inventory discovery; not yet production-validated"
+    },
+    {
+      "id": "pompano-discovery",
+      "name": "BMW of Pompano Beach",
+      "url": "https://www.bmwofpompano.com/inventory/used/volkswagen/arteon",
+      "state": "FL",
+      "kind": "inventory",
+      "adapter": "generic",
+      "enabled": true,
+      "max_pages": 10,
+      "scope": "Candidate inventory discovery; not yet production-validated"
+    },
+    {
+      "id": "university-discovery",
+      "name": "University Volkswagen Mazda",
+      "url": "https://www.universityvwmazda.com/inventory/used/volkswagen/arteon",
+      "state": "NM",
+      "kind": "inventory",
+      "adapter": "generic",
+      "enabled": true,
+      "max_pages": 10,
+      "scope": "Candidate inventory discovery; not yet production-validated"
+    },
+    {
+      "id": "sioux-falls-discovery",
+      "name": "Volkswagen Sioux Falls",
+      "url": "https://www.volkswagensiouxfalls.com/inventory/used/volkswagen/arteon",
+      "state": "SD",
+      "kind": "inventory",
+      "adapter": "generic",
+      "enabled": true,
+      "max_pages": 10,
+      "scope": "Candidate inventory discovery; not yet production-validated"
+    },
+    {
+      "id": "cochran-discovery",
+      "name": "Cochran Volkswagen",
+      "url": "https://www.cochranvw.com/inventory/used/volkswagen/arteon",
+      "state": "PA",
+      "kind": "inventory",
+      "adapter": "generic",
+      "enabled": true,
+      "max_pages": 10,
+      "scope": "Candidate inventory discovery; not yet production-validated"
+    },
+    {
+      "id": "mark-ficken-discovery",
+      "name": "Mark Ficken Lincoln",
+      "url": "https://www.markfickenlincoln.com/inventory/used/volkswagen/arteon",
+      "state": "NC",
+      "kind": "inventory",
+      "adapter": "generic",
+      "enabled": true,
+      "max_pages": 10,
+      "scope": "Candidate inventory discovery; not yet production-validated"
+    }
+  ]
+}
