@@ -84,6 +84,13 @@ class ParsingTests(unittest.TestCase):
         self.assertGreaterEqual(len(paths), 2, "Real-listing regression fixtures must be present")
         for path in paths:
             f = json.loads(path.read_text())
+            if "inventory_fixtures" in f:
+                for case in f["inventory_fixtures"]:
+                    page = '<script id="__NUXT_DATA__" type="application/json">' + json.dumps(case["nuxt_data"]) + '</script>'
+                    rows, links = parse_listings(page, case["url"], {"adapter": "chapman"})
+                    self.assertEqual(rows, [], "Inventory pricing must not be inferred from MSRP")
+                    self.assertEqual(links, [case["expected_url"]])
+                continue
             r = parse_listings(html(f["json_ld"]) + f.get("scoped_html", ""), f["url"], f["source"])[0][0]
             for key, value in f["expected"].items():
                 self.assertEqual(r[key], value, f"{path.name}: {key}")

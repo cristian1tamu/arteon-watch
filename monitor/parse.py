@@ -2,7 +2,7 @@
 import json
 import re
 from html.parser import HTMLParser
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, quote
 
 VIN = re.compile(r"^[A-HJ-NPR-Z0-9]{17}$")
 
@@ -176,7 +176,44 @@ def parse_listings(html, url, source):
             r = normalize(raw, urljoin(url, props.get("url") or url), source)
             if r and r["vin"] not in records:
                 records[r["vin"]] = r
-    return list(records.values()), page.links()
+    links = page.links()
+    if source.get("adapter") == "chapman":
+        links += chapman_inventory_links(nodes, url)
+    return list(records.values()), links
+
+
+def chapman_inventory_links(nodes, base):
+    """Decode only scalar vehicle references in public Nuxt inventory JSON.
+
+    Prices are deliberately read from the resulting VIN-scoped detail pages,
+    not computed from inventory MSRP, discounts, rebates or financing fields.
+    """
+    links = []
+    for node in nodes:
+        if node.tag != "script" or node.attrs.get("id") != "__NUXT_DATA__":
+            continue
+        try:
+            data = json.loads("".join(c for c in node.children if isinstance(c, str)))
+        except (ValueError, TypeError):
+            continue
+        if not isinstance(data, list):
+            continue
+        def scalar_ref(ref):
+            if type(ref) is int and 0 <= ref < len(data) and isinstance(data[ref], (str, int, float, bool)):
+                return data[ref]
+            return None
+        for entry in data:
+            if not isinstance(entry, dict) or "vin" not in entry:
+                continue
+            v = {k: scalar_ref(entry.get(k)) for k in ("vin", "year", "make", "model", "stockNumber", "arkona", "isCertified")}
+            if not VIN.fullmatch(str(v["vin"])) or v["model"] != "Arteon" or v["make"] != "Volkswagen" or v["year"] not in (2022, 2023):
+                continue
+            if not all(isinstance(v[k], str) and re.fullmatch(r"[A-Za-z0-9-]+", v[k]) for k in ("stockNumber", "arkona")):
+                continue
+            kind = "cpo" if v["isCertified"] is True else "used"
+            path = "/detail/" + "/".join(quote(str(x), safe="") for x in (kind, v["year"], v["make"], v["model"], v["stockNumber"], v["arkona"]))
+            links.append(urljoin(base, path))
+    return links
 
 
 def listing_links(links, base):
@@ -187,3 +224,20 @@ def listing_links(links, base):
         if p.scheme == "https" and p.netloc == urlsplit(base).netloc and "arteon" in p.path.lower() and "/blog/" not in p.path.lower() and (re.search(r"20(?:22|23)", p.path) or re.search(r"[A-HJ-NPR-Z0-9]{17}", p.path.upper())):
             found.add(url)
     return sorted(found)
+
+
+def recognized_inventory(html):
+    """A navigation link saying Inventory is not evidence of an inventory feed."""
+    page = Page(html)
+    for n in page.root.walk():
+        if n.tag == "script" and n.attrs.get("type") == "application/ld+json":
+            try:
+                data = json.loads("".join(c for c in n.children if isinstance(c, str)))
+            except (ValueError, TypeError):
+                continue
+            if any(VIN.fullmatch(str(r.get("vehicleIdentificationNumber", "")).upper()) for r in walk_json(data)):
+                return True
+        if n.attrs.get("itemtype", "").rstrip("/").endswith("/Car"):
+            if any(x.attrs.get("itemprop") == "vehicleIdentificationNumber" and VIN.fullmatch(x.attrs.get("content") or x.text().strip()) for x in n.walk()):
+                return True
+    return bool(re.search(r"\b(?:no vehicles|no results|0 vehicles found)\b", page.root.text(), re.I))

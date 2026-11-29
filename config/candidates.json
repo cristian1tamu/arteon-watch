@@ -76,6 +76,36 @@
       "enabled": true,
       "max_pages": 10,
       "scope": "Candidate inventory discovery; not yet production-validated"
+    },
+    {
+      "id": "chapman-search",
+      "name": "Chapman Volkswagen search",
+      "url": "https://www.chapmanvw.com/search",
+      "kind": "inventory",
+      "adapter": "chapman",
+      "state": "AZ",
+      "max_pages": 10,
+      "enabled": true
+    },
+    {
+      "id": "chapman-bmw-search",
+      "name": "Chapman BMW Chandler search",
+      "url": "https://www.chapmanbmwchandler.com/search",
+      "kind": "inventory",
+      "adapter": "chapman",
+      "state": "AZ",
+      "max_pages": 10,
+      "enabled": true
+    },
+    {
+      "id": "orland-api",
+      "name": "Volkswagen Orland Park published API",
+      "url": "https://www.vworland.com/wp-json/di-llm-mcp/v1/inventory?make=Volkswagen&model=Arteon&year_min=2022&year_max=2023&limit=100",
+      "kind": "inventory_api",
+      "adapter": "generic",
+      "state": "IL",
+      "enabled": true,
+      "max_pages": 10
     }
   ]
 }

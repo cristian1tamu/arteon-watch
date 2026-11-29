@@ -1,0 +1,48 @@
+{
+  "inventory_fixtures": [
+    {
+      "url": "https://www.chapmanvw.com/search",
+      "nuxt_data": [
+        {
+          "vin": 1,
+          "year": 2,
+          "make": 3,
+          "model": 4,
+          "stockNumber": 5,
+          "arkona": 6,
+          "isCertified": 7
+        },
+        "WVWTR7AN7PE011533",
+        2023,
+        "Volkswagen",
+        "Arteon",
+        "2261343A",
+        "CAV",
+        true
+      ],
+      "expected_url": "https://www.chapmanvw.com/detail/cpo/2023/Volkswagen/Arteon/2261343A/CAV"
+    },
+    {
+      "url": "https://www.chapmanbmwchandler.com/search",
+      "nuxt_data": [
+        {
+          "vin": 1,
+          "year": 2,
+          "make": 3,
+          "model": 4,
+          "stockNumber": 5,
+          "arkona": 6,
+          "isCertified": 7
+        },
+        "WVWTR7AN8PE011623",
+        2023,
+        "Volkswagen",
+        "Arteon",
+        "563880A",
+        "CAW",
+        false
+      ],
+      "expected_url": "https://www.chapmanbmwchandler.com/detail/used/2023/Volkswagen/Arteon/563880A/CAW"
+    }
+  ]
+}

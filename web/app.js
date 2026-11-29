@@ -35,7 +35,7 @@ function renderSummary() {
   $('stat-drops').textContent=vehicles.filter(v=>v.eligibility!=='excluded'&&drop(v)).length;
   $('stat-sync').textContent=date(db.last_success_at);
   $('sync-detail').textContent=`Last attempt: ${date(db.last_attempt_at)}`;
-  $('coverage-text').textContent=`Partial nationwide coverage · ${db.coverage?.healthy_sources ?? 0} healthy sources · ${(db.coverage?.states||[]).length} states reached. ${db.coverage?.limitation || 'Not all US dealerships are monitored.'}`;
+  $('coverage-text').textContent=`Partial nationwide coverage · ${db.coverage?.healthy_sources ?? 0} sources returning VINs · ${db.coverage?.proven_discovery_sources ?? 0} proven inventory feeds · ${(db.coverage?.states||[]).length} states reached. ${db.coverage?.limitation || 'Not all US dealerships are monitored.'}`;
   $('tab-count').textContent=vehicles.filter(v=>['match','priority'].includes(v.eligibility)&& (v.priority||v.status!=='removed')).length;
 }
 function filters() {return {tab,search:$('search').value,trim:$('trim').value,sort:$('sort').value,cpo:$('cpo').value,interior:$('interior').value,status:$('status').value,maxPrice:$('max-price').value,maxMiles:$('max-miles').value,newOnly:$('new-only').checked,dropsOnly:$('drops-only').checked};}
@@ -91,7 +91,7 @@ function compare() {
   $('compare-dialog').showModal();
 }
 function renderSources() {
-  $('source-table').innerHTML=Object.values(db.sources).map(s=>`<tr><td>${link(s.url,s.name)}<small>${e(s.scope||'Reference source')}</small></td><td>${tag(s.status,s.status==='success'?'good':s.status==='disabled'?'neutral':'warning')}</td><td>${s.retrieved_listings||0}</td><td>${e(date(s.last_success_at))}</td><td class="health-errors">${s.errors?.length?s.errors.map(err=>e(typeof err==='string'?err:err.reason)).join('<br>'):'No retrieval errors recorded.'}</td></tr>`).join('');
+  $('source-table').innerHTML=Object.values(db.sources).map(s=>`<tr><td>${link(s.url,s.name)}<small>${e(s.scope||'Reference source')}</small></td><td>${tag(s.status,s.status==='success'?'good':s.status==='disabled'?'neutral':'warning')}</td><td>${s.unique_vins ?? '—'}<small>${s.kind==='listing'?'Fixed listing':`${s.discovery_vins ?? 0} found through inventory`} · ${s.new_vins ?? 0} new</small></td><td>${e(date(s.last_success_at))}</td><td>${e(s.reliability?.assessment?.replaceAll('_',' ')||'Not assessed')}<small>${s.reliability?.scheduled_hours_observed ?? 0}/24 scheduled hours observed · ${s.reliability?.successful_hours ?? 0} successful</small></td><td class="health-errors">${s.errors?.length?s.errors.map(err=>e(typeof err==='string'?err:err.reason)).join('<br>'):'No retrieval errors recorded.'}</td></tr>`).join('');
 }
 const calcIds=['budget','purchase','addons','trade','doc','registration','transport'];
 function calc() {

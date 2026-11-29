@@ -10,7 +10,8 @@ from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 from .fetch import Client, FetchError
-from .parse import parse_listings, listing_links
+from .parse import parse_listings, listing_links, recognized_inventory
+from .reliability import record_check
 
 ROOT = Path(__file__).resolve().parents[1]
 PRIORITY = {"WVWTR7AN5PE016424": "Tom Wood Volkswagen", "WVWTR7AN7PE011533": "Chapman Volkswagen Scottsdale"}
@@ -131,7 +132,9 @@ def monitor(db, config, client=None, timestamp=None):
     successes, attempted, discovered = 0, 0, 0
     for source in config["sources"]:
         sid = source["id"]
+        previous_state = db["sources"].get(sid, {})
         state = {"name": source["name"], "url": source["url"], "scope": source.get("scope", "Dealer inventory"), "state": source.get("state"), "last_attempt_at": timestamp, "last_success_at": db["sources"].get(sid, {}).get("last_success_at"), "errors": [], "retrieved_listings": 0, "pages_checked": 0}
+        state.update(kind=source.get("kind", "listing"), unique_vins=0, new_vins=0, discovery_vins=0)
         db["sources"][sid] = state
         if not source.get("enabled", True):
             state.update(status="disabled", errors=[source.get("reason", "Not approved for monitoring")])
@@ -141,6 +144,7 @@ def monitor(db, config, client=None, timestamp=None):
         known = {o["listing_url"] for v in db["vehicles"].values() for o in v["observations"].values() if o["source_id"] == sid}
         pending += [(url, "listing") for url in sorted(known) if url != source["url"]]
         seen, checked_sitemaps, source_success = set(), 0, False
+        retrieved_vins, discovered_vins, discovery_urls = set(), set(), set()
         while pending and len(seen) < source.get("max_pages", 20):
             url, kind = pending.pop(0)
             if url in seen:
@@ -151,6 +155,19 @@ def monitor(db, config, client=None, timestamp=None):
             try:
                 response = client.get(url)
                 digest = hashlib.sha256(response.body.encode()).hexdigest()
+                if kind == "inventory_api":
+                    # Dealer-published API supplies detail URLs. Facts and prices
+                    # still require a successful VIN-scoped detail retrieval.
+                    payload = json.loads(response.body)
+                    if not isinstance(payload, dict) or payload.get("success") is not True or not isinstance(payload.get("vehicles"), list):
+                        raise FetchError("Inventory API structure unrecognized")
+                    found = listing_links([v["url"] for v in payload["vehicles"] if isinstance(v, dict) and isinstance(v.get("url"), str)], url)
+                    discovery_urls.update(found)
+                    pending += [(u, "listing") for u in found]
+                    if not isinstance(payload.get("total"), int) or payload["total"] > len(payload["vehicles"]):
+                        state["errors"].append({"url": url, "reason": "API result pagination incomplete; discovery limited"})
+                    source_success = True
+                    continue
                 if kind == "sitemap":
                     index, urls = sitemap_urls(response.body)
                     if index:
@@ -159,7 +176,9 @@ def monitor(db, config, client=None, timestamp=None):
                         for child in children[:5]:
                             pending.append((child, "sitemap"))
                     else:
-                        pending += [(u, "listing") for u in listing_links(urls, url)]
+                        found = listing_links(urls, url)
+                        discovery_urls.update(found)
+                        pending += [(u, "listing") for u in found]
                     checked_sitemaps += 1
                     source_success = True
                     continue
@@ -171,17 +190,23 @@ def monitor(db, config, client=None, timestamp=None):
                     # Generic redirected inventory is not evidence that a listing sold.
                     if not records:
                         raise FetchError("No matching VIN-scoped listing data; availability unknown")
-                elif not records and not any(k in response.body.lower() for k in ("vehicle-item", "no vehicles", "no results", "inventory")):
+                elif not records and not listing_links(links, response.url) and not recognized_inventory(response.body):
                     raise FetchError("Inventory structure unrecognized; discovery incomplete")
                 source_success = True
                 if kind != "listing":
-                    pending += [(u, "listing") for u in listing_links(links, response.url)]
+                    found = listing_links(links, response.url)
+                    discovery_urls.update(found)
+                    pending += [(u, "listing") for u in found]
                 for record in records:
                     if record["year"] not in (2022, 2023) and record["vin"] not in PRIORITY:
                         continue
                     # Record all candidate prices, even outside budget, to detect later drops.
                     if record["vin"] not in db["vehicles"]:
                         discovered += 1
+                        state["new_vins"] += 1
+                    retrieved_vins.add(record["vin"])
+                    if kind != "listing" or url in discovery_urls:
+                        discovered_vins.add(record["vin"])
                     apply_observation(db, record, sid, timestamp, digest)
                     successes += 1
                     state["retrieved_listings"] += 1
@@ -193,16 +218,21 @@ def monitor(db, config, client=None, timestamp=None):
                     fail_url(db, url, timestamp, reason, getattr(exc, "status", None))
         if pending:
             state["errors"].append({"url": source["url"], "reason": "Page cap reached; discovery incomplete"})
+        if checked_sitemaps and not discovered_vins:
+            state["errors"].append({"url": source["url"], "reason": "Sitemap fetched but target vehicle discovery unverified"})
+        state.update(unique_vins=len(retrieved_vins), discovery_vins=len(discovered_vins))
         if source_success:
             state["last_success_at"] = timestamp
         state["status"] = "partial" if source_success and state["errors"] else "success" if source_success else "failed"
+        record_check(state, previous_state, timestamp, os.environ.get("GITHUB_EVENT_NAME", "local"))
         print(f"{sid}: {state['status']}; {state['retrieved_listings']} listings; {len(state['errors'])} errors", flush=True)
     if successes:
         db["last_success_at"] = timestamp
     summarize(db, timestamp)
     run = {"at": timestamp, "successful_observations": successes, "pages_attempted": attempted, "new_vins": discovered, "status": "success" if successes else "failed"}
     db["runs"] = (db["runs"] + [run])[-168:]
-    db["coverage"] = {"scope": "Nationwide US search intent; participating public dealer sources only", "complete": False, "limitation": "This is a partial dealer-source watchlist, not an exhaustive US inventory feed. Blocked and unconfigured dealerships are not searched.", "configured_sources": len(config["sources"]), "healthy_sources": sum(s["status"] == "success" for s in db["sources"].values()), "states": sorted({s["state"] for s in db["sources"].values() if s.get("state") and s["status"] in ("success", "partial")})}
+    current = [db["sources"][s["id"]] for s in config["sources"]]
+    db["coverage"] = {"scope": "Nationwide US search intent; participating public dealer sources only", "complete": False, "limitation": "This is a partial dealer-source watchlist, not an exhaustive US inventory feed. Blocked and unconfigured dealerships are not searched.", "configured_sources": len(config["sources"]), "healthy_sources": sum(s["status"] == "success" and s["unique_vins"] > 0 for s in current), "proven_discovery_sources": sum(s["discovery_vins"] > 0 for s in current), "states": sorted({s["state"] for s in current if s.get("state") and s["unique_vins"] > 0})}
     return run
 
 

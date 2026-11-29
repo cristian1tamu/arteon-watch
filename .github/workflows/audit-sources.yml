@@ -17,6 +17,15 @@ jobs:
           python-version: '3.12'
       - name: Test discovery from an empty database
         run: python -m monitor.engine --config config/candidates.json --database /tmp/candidate-results.json
+      - name: Print public source evidence
+        run: |
+          python - <<'PYTHON'
+          import json
+          d = json.load(open('/tmp/candidate-results.json'))
+          print(json.dumps({'sources': d['sources'], 'vehicles': [
+              {k: v.get(k) for k in ('vin', 'year', 'price', 'mileage', 'trim', 'listing_url')}
+              for v in d['vehicles'].values() if v.get('observations')]}, indent=2))
+          PYTHON
       - uses: actions/upload-artifact@v4
         with:
           name: candidate-results
