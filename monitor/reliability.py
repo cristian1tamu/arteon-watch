@@ -22,6 +22,6 @@ def record_check(state, previous, timestamp, trigger):
     state["reliability"] = {
         "window_hours": 24, "scheduled_hours_observed": len(slots),
         "successful_hours": good, "missing_hours": max(0, 24 - len(slots)),
-        "assessment": "collecting" if not complete else "insufficient_runs" if len(slots) < 20 else "reliable" if good / len(slots) >= .95 else "degraded",
+        "assessment": "collecting" if not complete else "insufficient_runs" if len(slots) < 20 else "reliable" if good >= 23 else "degraded",
         "success_rate": good / len(slots) if slots else None,
     }

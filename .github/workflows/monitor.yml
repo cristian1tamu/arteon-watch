@@ -69,7 +69,8 @@ jobs:
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
               f.write(f"## Monitoring: {status}\n\nLast successful listing retrieval: {d['last_success_at']}\n\n")
               for s in d['sources'].values():
-                  f.write(f"- {s['name']}: {s['status']} ({s['retrieved_listings']} observations)\n")
+                  r = s.get('reliability', {})
+                  f.write(f"- {s['name']}: {s['status']} ({s.get('unique_vins', 0)} unique VINs; {s.get('discovery_vins', 0)} from inventory). Reliability: {r.get('assessment', 'not assessed')}, {r.get('successful_hours', 0)}/24 successful scheduled hours.\n")
           PY
       - uses: actions/upload-pages-artifact@v3
         with:

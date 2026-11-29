@@ -106,6 +106,28 @@
       "state": "IL",
       "enabled": true,
       "max_pages": 10
+    },
+    {
+      "id": "reydel-discovery",
+      "name": "Reydel Volkswagen of Edison",
+      "url": "https://www.reydelvw.com/sitemap.aspx",
+      "kind": "inventory",
+      "adapter": "generic",
+      "state": "NJ",
+      "location": "Edison, NJ",
+      "max_pages": 10,
+      "enabled": true
+    },
+    {
+      "id": "reydel-freehold-listing",
+      "name": "Reydel Volkswagen of Freehold group listing",
+      "url": "https://www.reydelvwfreehold.com/used-Freehold-2023-Volkswagen-Arteon-20T%2BSEL%2BPremium%2BR%2BLine-WVWTR7ANXPE018119",
+      "kind": "listing",
+      "adapter": "generic",
+      "state": "NJ",
+      "max_pages": 3,
+      "enabled": true,
+      "vin": "WVWTR7ANXPE018119"
     }
   ]
 }

@@ -15,14 +15,13 @@
     {
       "id": "tom-wood-group",
       "name": "Tom Wood Honda group listing",
-      "url": "https://www.tomwoodhonda.com/viewdetails/cpo/wvwtr7an5pe016424/2023-volkswagen-arteon-4dr-car",
-      "kind": "listing",
+      "url": "https://www.tomwoodhonda.com/inventory/used/volkswagen/arteon",
+      "kind": "inventory",
       "adapter": "generic",
       "state": "IN",
-      "scope": "Syndicated dealer-group listing; physical selling location unverified",
-      "vin": "WVWTR7AN5PE016424",
+      "scope": "Dealer-group inventory discovery; selling location unverified",
       "enabled": true,
-      "max_pages": 3
+      "max_pages": 10
     },
     {
       "id": "chapman-priority",
@@ -39,24 +38,26 @@
     {
       "id": "chapman-inventory",
       "name": "Chapman Volkswagen inventory",
-      "url": "https://www.chapman-vw.com/llm/inventory/",
+      "url": "https://www.chapmanvw.com/search",
       "kind": "inventory",
-      "adapter": "generic",
+      "adapter": "chapman",
       "state": "AZ",
       "location": "Scottsdale, AZ",
       "enabled": true,
-      "max_pages": 15
+      "max_pages": 15,
+      "scope": "Public dealer inventory; VIN detail pages verify facts"
     },
     {
       "id": "chapman-bmw",
       "name": "Chapman BMW Chandler",
-      "url": "https://www.chapmanbmwchandler.com/detail/used/2023/Volkswagen/Arteon/563880A/CAW",
-      "kind": "listing",
+      "url": "https://www.chapmanbmwchandler.com/search",
+      "kind": "inventory",
       "adapter": "chapman",
       "state": "AZ",
       "location": "Chandler, AZ",
       "enabled": true,
-      "max_pages": 15
+      "max_pages": 15,
+      "scope": "Public dealer inventory; VIN detail pages verify facts"
     },
     {
       "id": "flow-conditional",

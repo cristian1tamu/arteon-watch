@@ -133,6 +133,8 @@ def monitor(db, config, client=None, timestamp=None):
     for source in config["sources"]:
         sid = source["id"]
         previous_state = db["sources"].get(sid, {})
+        if previous_state.get("url") != source["url"] or previous_state.get("kind") != source.get("kind", "listing"):
+            previous_state = {}  # A changed feed needs a new reliability window.
         state = {"name": source["name"], "url": source["url"], "scope": source.get("scope", "Dealer inventory"), "state": source.get("state"), "last_attempt_at": timestamp, "last_success_at": db["sources"].get(sid, {}).get("last_success_at"), "errors": [], "retrieved_listings": 0, "pages_checked": 0}
         state.update(kind=source.get("kind", "listing"), unique_vins=0, new_vins=0, discovery_vins=0)
         db["sources"][sid] = state
