@@ -6,7 +6,7 @@ A free, independently operated Volkswagen Arteon dashboard with a real hourly Py
 
 ## Open the dashboard
 
-The intended Pages address is **https://cristian1tamu.github.io/arteon-watch/**. It becomes live after the repository owner enables Pages with **GitHub Actions** as its source and the deployment job succeeds. A checked-in workflow alone does not prove deployment.
+**Live dashboard: [cristian1tamu.github.io/arteon-watch](https://cristian1tamu.github.io/arteon-watch/).** GitHub Pages is enabled with GitHub Actions, and the deployment and monitoring health jobs have succeeded. The owner completed the one-time Pages setting; the steps below document setup for a fork or future repair.
 
 ## One-time GitHub settings
 
