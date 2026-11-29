@@ -1,0 +1,15 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {calculate,filterVehicles,state,drop,escapeHTML,safeURL,meetsCriteria} from '../web/model.mjs';
+const time=Date.parse('2026-11-20T12:00:00Z');
+const vehicle={vin:'test',year:2023,trim:'SEL Premium R-Line',drivetrain:'4Motion / AWD',price:35000,mileage:42000,eligibility:'match',status:'available',snapshot_at:'2026-11-20T11:00:00Z'};
+test('Texas tax and fees total correctly',()=>{const c=calculate({purchase:35000,registration:350,budget:40000});assert.equal(c.tax,2187.5);assert.equal(c.total,37537.5);assert.equal(c.remaining,2462.5);});
+test('trade-in reduces tax, not the displayed OTD purchase total',()=>{const c=calculate({purchase:30000,trade:10000,registration:350,budget:40000});assert.equal(c.tax,1250);assert.equal(c.total,31600);assert.equal(c.balance,21600);});
+test('max asking price respects fees, add-ons and trade',()=>{const inputs={budget:35000,trade:10000,addons:500,doc:200,registration:350,transport:900};const c=calculate(inputs);assert.ok(Math.abs(calculate({...inputs,purchase:c.maxPrice}).total-35000)<.02);});
+test('trade larger than purchase never produces negative tax',()=>{assert.equal(calculate({purchase:10000,trade:15000}).tax,0);});
+test('stale thresholds, removed and unverified are distinct',()=>{assert.equal(state(vehicle,time),'fresh');assert.equal(state(vehicle,time+4*3600000),'stale');assert.equal(state({...vehicle,status:'stale'},time),'stale');assert.equal(state({...vehicle,status:'removed'},time),'removed');assert.equal(state({status:'unverified'},time),'unverified');});
+test('priority VIN remains visible over price and mileage filters',()=>{const priority={...vehicle,vin:'priority',priority:true,eligibility:'priority',price:60000};assert.deepEqual(filterVehicles([vehicle,priority],{tab:'shortlist',maxPrice:20000,maxMiles:1000},time),[priority]);});
+test('excluded and removed listings stay out of normal shortlist',()=>{assert.equal(filterVehicles([{...vehicle,eligibility:'excluded'},{...vehicle,status:'removed'}],{tab:'shortlist'},time).length,0);});
+test('no price is unknown, never counted as within criteria',()=>{assert.equal(meetsCriteria({...vehicle,price:null}),false);});
+test('only same-source recorded reductions count',()=>{assert.equal(drop({...vehicle,price_history:[{at:'2026-11-20T11:00:00Z',price:31000,change:null}]},time),null);assert.equal(drop({...vehicle,price_history:[{at:'2026-11-20T11:00:00Z',price:31000,change:-1000}]},time).change,-1000);});
+test('untrusted listing text and javascript links are inert',()=>{assert.equal(escapeHTML('<img onerror="x">'),'&lt;img onerror=&quot;x&quot;&gt;');assert.equal(safeURL('javascript:alert(1)'),'#');assert.equal(safeURL('https://user:password@example.com'),'#');});

@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Build and local preview artifacts
+dist/
+.openai/
+playwright-report/
+test-results/

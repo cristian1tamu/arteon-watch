@@ -1,0 +1,230 @@
+{
+  "sources": [
+    {
+      "id": "tom-wood-priority",
+      "name": "Tom Wood Volkswagen",
+      "url": "https://www.tomwoodvolkswagen.com/used/Volkswagen/2023-Volkswagen-Arteon-For-Sale-in-Indianapolis-IN-e740efd5ac185be1f0e61ab7e35f5b30.htm",
+      "kind": "listing",
+      "adapter": "dealer_com",
+      "state": "IN",
+      "location": "Indianapolis, IN",
+      "enabled": true,
+      "max_pages": 15,
+      "vin": "WVWTR7AN5PE016424"
+    },
+    {
+      "id": "chapman-priority",
+      "name": "Chapman Volkswagen Scottsdale",
+      "url": "https://www.chapmanvw.com/detail/cpo/2023/Volkswagen/Arteon/2261343A/CAV",
+      "kind": "listing",
+      "adapter": "chapman",
+      "state": "AZ",
+      "location": "Scottsdale, AZ",
+      "enabled": true,
+      "max_pages": 15,
+      "vin": "WVWTR7AN7PE011533"
+    },
+    {
+      "id": "chapman-inventory",
+      "name": "Chapman Volkswagen inventory",
+      "url": "https://www.chapman-vw.com/llm/inventory/",
+      "kind": "inventory",
+      "adapter": "generic",
+      "state": "AZ",
+      "location": "Scottsdale, AZ",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "chapman-bmw",
+      "name": "Chapman BMW Chandler",
+      "url": "https://www.chapmanbmwchandler.com/detail/used/2023/Volkswagen/Arteon/563880A/CAW",
+      "kind": "listing",
+      "adapter": "chapman",
+      "state": "AZ",
+      "location": "Chandler, AZ",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "flow-conditional",
+      "name": "Flow Volvo Cars Greensboro",
+      "url": "https://www.flowvolvocarsgreensboro.com/used/Volkswagen/2023-Volkswagen-Arteon-ee3dffaeac18356e65a00d5832d2528b.htm",
+      "kind": "listing",
+      "adapter": "dealer_com",
+      "state": "NC",
+      "location": "Greensboro, NC",
+      "vin": "WVWTR7AN0PE012460",
+      "enabled": true,
+      "max_pages": 3
+    },
+    {
+      "id": "park-place",
+      "name": "Luther Park Place Motor Cars",
+      "url": "https://www.parkplacemotorcars.com/inventory/certified-used-2023-volkswagen-arteon-sel-premium-r-line-awd-4dr-car-wvwtr7an2pe014856/",
+      "kind": "listing",
+      "adapter": "generic",
+      "state": "MN",
+      "location": "Rochester, MN",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "reading",
+      "name": "Reading Volkswagen",
+      "url": "https://www.readingvw.com/certified/Volkswagen/2023-Volkswagen-Arteon-Leesport-PA-317cb516ac181bdb9ee3abf578739f8a.htm",
+      "kind": "listing",
+      "adapter": "dealer_com",
+      "state": "PA",
+      "location": "Leesport, PA",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "hendrick-columbia",
+      "name": "Hendrick GMC Columbia",
+      "url": "https://www.hendrickgmccolumbia.com/inventory/used-2023-volkswagen-arteon-sel-r-line-awd-sedan-wvwar7an0pe001501/",
+      "kind": "listing",
+      "adapter": "generic",
+      "state": "SC",
+      "location": "Columbia, SC",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "lenox",
+      "name": "Volkswagen Lenox",
+      "url": "https://www.vwlenox.com/used/Volkswagen/2023-Volkswagen-Arteon-60565c1dac1853f68714c455d106e6e0.htm",
+      "kind": "listing",
+      "adapter": "dealer_com",
+      "state": "MA",
+      "location": "Lenox, MA",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "miami-lakes",
+      "name": "AutoNation Honda Miami Lakes",
+      "url": "https://www.autonationhondamiamilakes.com/used/Volkswagen/2022-Volkswagen-Arteon-c055b30aac1812bef6ec80189c7918e7.htm",
+      "kind": "listing",
+      "adapter": "dealer_com",
+      "state": "FL",
+      "location": "Miami Lakes, FL",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "thousand-oaks",
+      "name": "Volkswagen Thousand Oaks",
+      "url": "https://www.vwthousandoaks.com/inventory/used-2022-volkswagen-arteon-2-0t-sel-r-line-awd-4d-sedan-wvwar7an3ne009511/",
+      "kind": "listing",
+      "adapter": "generic",
+      "state": "CA",
+      "location": "Thousand Oaks, CA",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "bayside",
+      "name": "Bayside Volkswagen",
+      "url": "https://www.baysidevw.com/inventory/used/volkswagen/arteon",
+      "kind": "inventory",
+      "adapter": "generic",
+      "state": "NY",
+      "location": "Bayside, NY",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "winn-inventory",
+      "name": "Winn Volkswagen Woodland Hills",
+      "url": "https://www.winnvwwoodlandhills.com/llm/inventory",
+      "kind": "inventory",
+      "adapter": "generic",
+      "state": "CA",
+      "location": "Woodland Hills, CA",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "timmons-inventory",
+      "name": "Timmons Volkswagen",
+      "url": "https://www.timmonsvw.com/llm/inventory",
+      "kind": "inventory",
+      "adapter": "generic",
+      "state": "CA",
+      "location": "Long Beach, CA",
+      "enabled": true,
+      "max_pages": 15
+    },
+    {
+      "id": "tom-wood-discovery",
+      "name": "Tom Wood Volkswagen discovery",
+      "url": "https://www.tomwoodvolkswagen.com/sitemap.xml",
+      "kind": "sitemap",
+      "adapter": "dealer_com",
+      "state": "IN",
+      "location": null,
+      "enabled": true,
+      "max_pages": 15,
+      "scope": "Dealer sitemap discovery"
+    },
+    {
+      "id": "reading-discovery",
+      "name": "Reading Volkswagen discovery",
+      "url": "https://www.readingvw.com/sitemap.xml",
+      "kind": "sitemap",
+      "adapter": "dealer_com",
+      "state": "PA",
+      "location": null,
+      "enabled": true,
+      "max_pages": 15,
+      "scope": "Dealer sitemap discovery"
+    },
+    {
+      "id": "lenox-discovery",
+      "name": "Volkswagen Lenox discovery",
+      "url": "https://www.vwlenox.com/sitemap.xml",
+      "kind": "sitemap",
+      "adapter": "dealer_com",
+      "state": "MA",
+      "location": null,
+      "enabled": true,
+      "max_pages": 15,
+      "scope": "Dealer sitemap discovery"
+    },
+    {
+      "id": "hendrick-national",
+      "name": "Hendrick Automotive Group",
+      "url": "https://www.hendrickcars.com/sitemap.xml",
+      "kind": "sitemap",
+      "adapter": "dealer_com",
+      "state": null,
+      "location": null,
+      "enabled": true,
+      "max_pages": 15,
+      "scope": "Multi-state dealership network"
+    },
+    {
+      "id": "kbb",
+      "name": "Kelley Blue Book",
+      "url": "https://www.kbb.com/",
+      "enabled": false,
+      "reason": "Manual valuation reference only. KBB terms prohibit systematic automated data extraction; no free licensed API configured."
+    },
+    {
+      "id": "cars-com",
+      "name": "Cars.com",
+      "url": "https://www.cars.com/",
+      "enabled": false,
+      "reason": "Terms prohibit automated collection; search and vehicle-detail paths restricted by robots.txt."
+    },
+    {
+      "id": "carfax",
+      "name": "CARFAX service reports",
+      "url": "https://www.carfax.com/",
+      "enabled": false,
+      "reason": "No licensed service-history feed. Reports may require access rights; no automated scraping or inferred maintenance records."
+    }
+  ]
+}

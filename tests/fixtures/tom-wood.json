@@ -1,0 +1,70 @@
+{
+  "captured_at": "2026-11-29T03:16:00Z",
+  "note": "Reduced real publicly retrieved structured listing; only facts needed for parser regression. Not production data.",
+  "url": "https://www.tomwoodvolkswagen.com/used/Volkswagen/2023-Volkswagen-Arteon-For-Sale-in-Indianapolis-IN-e740efd5ac185be1f0e61ab7e35f5b30.htm",
+  "source": {
+    "name": "tom-wood",
+    "adapter": "dealer_com"
+  },
+  "json_ld": {
+    "@context": "https://schema.org/",
+    "@type": [
+      "Product",
+      "Car"
+    ],
+    "name": "Used 2023 Volkswagen Arteon 2.0T SEL Premium R-Line",
+    "url": "https://www.tomwoodvolkswagen.com/used/Volkswagen/2023-Volkswagen-Arteon-For-Sale-in-Indianapolis-IN-e740efd5ac185be1f0e61ab7e35f5b30.htm",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "35960",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.tomwoodvolkswagen.com/used/Volkswagen/2023-Volkswagen-Arteon-For-Sale-in-Indianapolis-IN-e740efd5ac185be1f0e61ab7e35f5b30.htm",
+      "seller": {
+        "@type": "AutoDealer",
+        "name": "Tom Wood Volkswagen",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Indianapolis",
+          "addressRegion": "IN",
+          "postalCode": "46240",
+          "addressCountry": "US"
+        }
+      }
+    },
+    "vehicleIdentificationNumber": "WVWTR7AN5PE016424",
+    "sku": "VIT016424",
+    "vehicleModelDate": 2023,
+    "brand": {
+      "@type": "Brand",
+      "name": "Volkswagen"
+    },
+    "manufacturer": {
+      "@context": "https://schema.org/",
+      "@type": "Organization",
+      "name": "Volkswagen"
+    },
+    "model": "Arteon",
+    "image": "https://pictures.dealer.com/t/tomwoodindianapolisvw/0868/71a278a62871681ee28c8e6d09a2aa18x.jpg",
+    "color": "Opal White",
+    "vehicleInteriorColor": "Stone/Raven",
+    "mileageFromOdometer": {
+      "@type": "QuantitativeValue",
+      "value": 18696,
+      "unitCode": "SMI"
+    },
+    "vehicleTransmission": "7-Speed DSG Automatic with Tiptronic",
+    "driveWheelConfiguration": "https://schema.org/AllWheelDriveConfiguration",
+    "bodyType": "Sedan",
+    "numberOfDoors": 4,
+    "vehicleEngine": "TSI DOHC",
+    "fuelType": "Gasoline",
+    "itemCondition": "https://schema.org/UsedCondition"
+  },
+  "scoped_html": "<div id=\"dealernotes1-collapse\">Volkswagen Certified Pre-Owned Details</div>",
+  "expected": {
+    "vin": "WVWTR7AN5PE016424",
+    "price": 35960,
+    "cpo": "vw_advertised"
+  }
+}

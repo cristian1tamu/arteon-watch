@@ -1,0 +1,63 @@
+{
+  "captured_at": "2026-11-29T03:16:00Z",
+  "note": "Reduced real publicly retrieved structured listing; only facts needed for parser regression. Not production data.",
+  "url": "https://www.chapmanvw.com/detail/cpo/2023/Volkswagen/Arteon/2261343A/CAV",
+  "source": {
+    "name": "chapman",
+    "adapter": "chapman"
+  },
+  "json_ld": {
+    "@context": "https://schema.org",
+    "@type": "Car",
+    "vehicleConfiguration": "4dr Sedan AWD",
+    "vehicleEngine": {
+      "@type": "EngineSpecification",
+      "engineType": "2.0L: I4 Turbo",
+      "fuelType": "Gasoline"
+    },
+    "vehicleIdentificationNumber": "WVWTR7AN7PE011533",
+    "vehicleInteriorColor": "Titan Black",
+    "vehicleInteriorType": "",
+    "vehicleModelDate": "2023",
+    "vehicleTransmission": "7-Speed Shiftable Automatic",
+    "brand": "Volkswagen",
+    "color": "Moonstone Gray",
+    "itemCondition": "UsedCondition",
+    "model": "Arteon",
+    "image": "https://photos.chapmanchoice.com/vehicles/CAV/1280/WVWTR7AN7PE011533-52.jpg",
+    "name": "2023 Volkswagen Arteon SEL Premium R-Line",
+    "url": "https://www.chapmanvw.com/detail/cpo/2023/Volkswagen/Arteon/2261343A/CAV",
+    "offers": {
+      "@type": "Offer",
+      "availability": "InStock",
+      "priceCurrency": "USD",
+      "price": 29809,
+      "offeredBy": {
+        "@type": "AutomotiveBusiness",
+        "name": "Chapman Volkswagen Scottsdale",
+        "url": "https://www.chapmanvw.com",
+        "image": "https://assets.chapmanchoice.com/img/dealers/CAV.webp",
+        "priceRange": "$ - $$$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Scottsdale",
+          "addressRegion": "AZ",
+          "postalCode": "85251",
+          "addressCountry": "US"
+        }
+      }
+    },
+    "mileageFromOdometer": {
+      "@type": "QuantitativeValue",
+      "unitCode": "SMI",
+      "unitText": "miles",
+      "value": 43870
+    }
+  },
+  "scoped_html": "<details>Certified Preowned Details 2-year or 24,000-mile limited warranty</details>",
+  "expected": {
+    "vin": "WVWTR7AN7PE011533",
+    "price": 29809,
+    "cpo": "vw_advertised"
+  }
+}
