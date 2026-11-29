@@ -35,6 +35,7 @@ Tom Wood's page advertises both a base price and a final structured price. The m
 | Hendrick national group sitemap | Public sitemap could be retrieved, but the initial pass yielded no parseable target listings. This does not prove the group has no Arteons. Its individual Columbia dealer page did work. |
 | Cars.com | [Terms prohibit automated collection](https://www.cars.com/about/terms/); robots also restrict shopping-result and vehicle-detail paths. Disabled. |
 | Kelley Blue Book | [Terms prohibit systematic automated extraction](https://www.kbb.com/company/terms-of-service/). Manual valuation link/local reference only; no scraping or paid API. |
+| Flow Volvo Greensboro conditional VIN | The indexed detail URL returned HTTP 410 during live checks. The conditional record remains excluded with unknown price; an indexed $33,798 price was not imported as current. |
 | CARFAX | No authorized free full-history feed configured. Full service records and warranty dates are unavailable; not reconstructed from generic clean-history claims. |
 | CarGurus, Edmunds, Capital One, search snippets | Discovery/research references only, not configured automated feeds. No completeness or freshness guarantee; not a substitute for successful dealer retrieval. |
 
