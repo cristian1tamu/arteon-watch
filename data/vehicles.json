@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-11-29T03:59:46Z",
-  "last_success_at": "2026-11-29T03:59:46Z",
+  "last_attempt_at": "2026-11-29T04:01:21Z",
+  "last_success_at": "2026-11-29T04:01:21Z",
   "vehicles": {
     "WVWTR7AN5PE016424": {
       "vin": "WVWTR7AN5PE016424",
@@ -35,7 +35,7 @@
           "reported_days_on_market": null,
           "source_id": "tom-wood-discovery",
           "observed_at": "2026-11-29T03:34:02Z",
-          "last_attempt_at": "2026-11-29T03:59:46Z",
+          "last_attempt_at": "2026-11-29T04:01:21Z",
           "fetch_status": "failed",
           "evidence_sha256": "0e5f2458540fc173a1639ddbe560767e3f46e05036ce9f006f5321659e9bf942",
           "error": "robots.txt could not be verified: HTTP 403"
@@ -65,10 +65,10 @@
           "price_basis": "Dealer structured advertised USD price; confirm fees and conditions",
           "reported_days_on_market": null,
           "source_id": "tom-wood-group",
-          "observed_at": "2026-11-29T03:59:46Z",
-          "last_attempt_at": "2026-11-29T03:59:46Z",
+          "observed_at": "2026-11-29T04:01:21Z",
+          "last_attempt_at": "2026-11-29T04:01:21Z",
           "fetch_status": "success",
-          "evidence_sha256": "c6db2925e65dfb90425c5116f3210472c105b4f82dfa054ce2671f8d9f584510"
+          "evidence_sha256": "5d89e67ccc8fd421a4ccca6a8b6542ea02f275e135b92f055ae5101b34ebbc34"
         }
       },
       "price_history": [
@@ -112,9 +112,9 @@
       "price_basis": "Dealer structured advertised USD price; confirm fees and conditions",
       "reported_days_on_market": null,
       "selected_source_id": "tom-wood-group",
-      "last_seen_at": "2026-11-29T03:59:46Z",
-      "snapshot_at": "2026-11-29T03:59:46Z",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_seen_at": "2026-11-29T04:01:21Z",
+      "snapshot_at": "2026-11-29T04:01:21Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "price_conflict": false,
       "eligibility": "priority",
       "eligibility_reason": "Always monitored regardless of price or mileage",
@@ -150,11 +150,11 @@
           "maintenance_status": "No verified service report retrieved",
           "price_basis": "Dealer structured advertised USD price; confirm fees and conditions",
           "reported_days_on_market": null,
-          "source_id": "chapman-priority",
-          "observed_at": "2026-11-29T03:59:46Z",
-          "last_attempt_at": "2026-11-29T03:59:46Z",
+          "source_id": "chapman-inventory",
+          "observed_at": "2026-11-29T04:01:21Z",
+          "last_attempt_at": "2026-11-29T04:01:21Z",
           "fetch_status": "success",
-          "evidence_sha256": "ae301f4d28b01d0d5fb263c6e731d1b68746c5d586dcaf3601d7afb6ced97cc8"
+          "evidence_sha256": "07e3e407e891d7f11bc768938b6a115eea996ac0c9e00a8310506cae25f099bd"
         },
         "https://www.chapman-vw.com/inventory/certified-used-2023-volkswagen-arteon-sel-premium-r-line-awd-4dr-car-wvwtr7an7pe011533/": {
           "vin": "WVWTR7AN7PE011533",
@@ -182,7 +182,7 @@
           "reported_days_on_market": null,
           "source_id": "chapman-inventory",
           "observed_at": "2026-11-29T03:34:02Z",
-          "last_attempt_at": "2026-11-29T03:59:46Z",
+          "last_attempt_at": "2026-11-29T04:01:21Z",
           "fetch_status": "failed",
           "evidence_sha256": "0ae5c22f4c1b51d65451603d530a7fdd820eda1ee42cf44267d2aa3350c7e1ad",
           "error": "robots.txt could not be verified: HTTP 403"
@@ -228,10 +228,10 @@
       "maintenance_status": "No verified service report retrieved",
       "price_basis": "Dealer structured advertised USD price; confirm fees and conditions",
       "reported_days_on_market": null,
-      "selected_source_id": "chapman-priority",
-      "last_seen_at": "2026-11-29T03:59:46Z",
-      "snapshot_at": "2026-11-29T03:59:46Z",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "selected_source_id": "chapman-inventory",
+      "last_seen_at": "2026-11-29T04:01:21Z",
+      "snapshot_at": "2026-11-29T04:01:21Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "price_conflict": false,
       "eligibility": "priority",
       "eligibility_reason": "Always monitored regardless of price or mileage",
@@ -267,10 +267,10 @@
           "price_basis": "Dealer structured advertised USD price; confirm fees and conditions",
           "reported_days_on_market": null,
           "source_id": "chapman-bmw",
-          "observed_at": "2026-11-29T03:59:46Z",
-          "last_attempt_at": "2026-11-29T03:59:46Z",
+          "observed_at": "2026-11-29T04:01:21Z",
+          "last_attempt_at": "2026-11-29T04:01:21Z",
           "fetch_status": "success",
-          "evidence_sha256": "c809c9351ded9cb4d0361d147ffcbc31d99cdfd49093d198c18778e4b9a334db"
+          "evidence_sha256": "0d8fc1b539ff328777ae129cdd5bf795e6e1af4ded64af2b1d847f76ed0252f3"
         }
       },
       "price_history": [
@@ -306,9 +306,9 @@
       "price_basis": "Dealer structured advertised USD price; confirm fees and conditions",
       "reported_days_on_market": null,
       "selected_source_id": "chapman-bmw",
-      "last_seen_at": "2026-11-29T03:59:46Z",
-      "snapshot_at": "2026-11-29T03:59:46Z",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_seen_at": "2026-11-29T04:01:21Z",
+      "snapshot_at": "2026-11-29T04:01:21Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "status": "available",
       "price_conflict": false,
       "eligibility": "match",
@@ -346,7 +346,7 @@
           "reported_days_on_market": null,
           "source_id": "park-place",
           "observed_at": "2026-11-29T03:34:02Z",
-          "last_attempt_at": "2026-11-29T03:59:46Z",
+          "last_attempt_at": "2026-11-29T04:01:21Z",
           "fetch_status": "failed",
           "evidence_sha256": "9be04ff88fac0ce96741475788bc08fa88537ab05eda3c2a61482b3a24cc0533",
           "error": "robots.txt could not be verified: HTTP 403"
@@ -387,7 +387,7 @@
       "selected_source_id": "park-place",
       "last_seen_at": "2026-11-29T03:34:02Z",
       "snapshot_at": "2026-11-29T03:34:02Z",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "status": "stale",
       "price_conflict": false,
       "eligibility": "outside_criteria",
@@ -425,7 +425,7 @@
           "reported_days_on_market": null,
           "source_id": "hendrick-columbia",
           "observed_at": "2026-11-29T03:34:02Z",
-          "last_attempt_at": "2026-11-29T03:59:46Z",
+          "last_attempt_at": "2026-11-29T04:01:21Z",
           "fetch_status": "failed",
           "evidence_sha256": "47ab31017a28c501b0eb50467319e5f53e68580febb58b34de40592830e9ad7a",
           "error": "robots.txt could not be verified: HTTP 403"
@@ -466,7 +466,7 @@
       "selected_source_id": "hendrick-columbia",
       "last_seen_at": "2026-11-29T03:34:02Z",
       "snapshot_at": "2026-11-29T03:34:02Z",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "status": "stale",
       "price_conflict": false,
       "eligibility": "outside_criteria",
@@ -504,7 +504,7 @@
           "reported_days_on_market": null,
           "source_id": "thousand-oaks",
           "observed_at": "2026-11-29T03:34:02Z",
-          "last_attempt_at": "2026-11-29T03:59:46Z",
+          "last_attempt_at": "2026-11-29T04:01:21Z",
           "fetch_status": "failed",
           "evidence_sha256": "880d389fa367ed76c758a8b86dbc1d593edf657874fd37052ece6233e5f246cb",
           "error": "robots.txt could not be verified: HTTP 403"
@@ -545,7 +545,7 @@
       "selected_source_id": "thousand-oaks",
       "last_seen_at": "2026-11-29T03:34:02Z",
       "snapshot_at": "2026-11-29T03:34:02Z",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "status": "stale",
       "price_conflict": false,
       "eligibility": "outside_criteria",
@@ -582,10 +582,10 @@
           "price_basis": "Dealer structured advertised USD price; confirm fees and conditions",
           "reported_days_on_market": null,
           "source_id": "bayside",
-          "observed_at": "2026-11-29T03:59:46Z",
-          "last_attempt_at": "2026-11-29T03:59:46Z",
+          "observed_at": "2026-11-29T04:01:21Z",
+          "last_attempt_at": "2026-11-29T04:01:21Z",
           "fetch_status": "success",
-          "evidence_sha256": "bc2302e4f3d9c28766e446940ef72dfd3a3b4eba44d7be96d8f1f366cca6d129"
+          "evidence_sha256": "20558ce6ad01965ae0b5bf28240c120d979ad83c529e49d1c856610d46d3fee1"
         }
       },
       "price_history": [
@@ -621,9 +621,9 @@
       "price_basis": "Dealer structured advertised USD price; confirm fees and conditions",
       "reported_days_on_market": null,
       "selected_source_id": "bayside",
-      "last_seen_at": "2026-11-29T03:59:46Z",
-      "snapshot_at": "2026-11-29T03:59:46Z",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_seen_at": "2026-11-29T04:01:21Z",
+      "snapshot_at": "2026-11-29T04:01:21Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "status": "available",
       "price_conflict": false,
       "eligibility": "unverified",
@@ -663,7 +663,7 @@
       "url": "https://www.tomwoodvolkswagen.com/used/Volkswagen/2023-Volkswagen-Arteon-For-Sale-in-Indianapolis-IN-e740efd5ac185be1f0e61ab7e35f5b30.htm",
       "scope": "Dealer inventory",
       "state": "IN",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": "2026-11-29T03:34:02Z",
       "errors": [
         {
@@ -687,6 +687,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -704,8 +713,8 @@
       "url": "https://www.chapmanvw.com/detail/cpo/2023/Volkswagen/Arteon/2261343A/CAV",
       "scope": "Dealer inventory",
       "state": "AZ",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
-      "last_success_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
+      "last_success_at": "2026-11-29T04:01:21Z",
       "errors": [],
       "retrieved_listings": 1,
       "pages_checked": 1,
@@ -717,6 +726,15 @@
       "checks": [
         {
           "at": "2026-11-29T03:59:46Z",
+          "trigger": "push",
+          "status": "success",
+          "unique_vins": 1,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 0
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
           "trigger": "push",
           "status": "success",
           "unique_vins": 1,
@@ -737,40 +755,36 @@
     },
     "chapman-inventory": {
       "name": "Chapman Volkswagen inventory",
-      "url": "https://www.chapman-vw.com/llm/inventory/",
-      "scope": "Dealer inventory",
+      "url": "https://www.chapmanvw.com/search",
+      "scope": "Public dealer inventory; VIN detail pages verify facts",
       "state": "AZ",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
-      "last_success_at": "2026-11-29T03:34:02Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
+      "last_success_at": "2026-11-29T04:01:21Z",
       "errors": [
-        {
-          "url": "https://www.chapman-vw.com/llm/inventory/",
-          "reason": "robots.txt could not be verified: HTTP 403"
-        },
         {
           "url": "https://www.chapman-vw.com/inventory/certified-used-2023-volkswagen-arteon-sel-premium-r-line-awd-4dr-car-wvwtr7an7pe011533/",
           "reason": "robots.txt could not be verified: HTTP 403"
         }
       ],
-      "retrieved_listings": 0,
-      "pages_checked": 2,
+      "retrieved_listings": 1,
+      "pages_checked": 3,
       "kind": "inventory",
-      "unique_vins": 0,
+      "unique_vins": 1,
       "new_vins": 0,
-      "discovery_vins": 0,
-      "status": "failed",
+      "discovery_vins": 1,
+      "status": "partial",
       "checks": [
         {
-          "at": "2026-11-29T03:59:46Z",
+          "at": "2026-11-29T04:01:21Z",
           "trigger": "push",
-          "status": "failed",
-          "unique_vins": 0,
+          "status": "partial",
+          "unique_vins": 1,
           "new_vins": 0,
-          "discovery_vins": 0,
-          "errors": 2
+          "discovery_vins": 1,
+          "errors": 1
         }
       ],
-      "reliability_started_at": "2026-11-29T03:59:46Z",
+      "reliability_started_at": "2026-11-29T04:01:21Z",
       "reliability": {
         "window_hours": 24,
         "scheduled_hours_observed": 0,
@@ -782,31 +796,31 @@
     },
     "chapman-bmw": {
       "name": "Chapman BMW Chandler",
-      "url": "https://www.chapmanbmwchandler.com/detail/used/2023/Volkswagen/Arteon/563880A/CAW",
-      "scope": "Dealer inventory",
+      "url": "https://www.chapmanbmwchandler.com/search",
+      "scope": "Public dealer inventory; VIN detail pages verify facts",
       "state": "AZ",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
-      "last_success_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
+      "last_success_at": "2026-11-29T04:01:21Z",
       "errors": [],
       "retrieved_listings": 1,
-      "pages_checked": 1,
-      "kind": "listing",
+      "pages_checked": 2,
+      "kind": "inventory",
       "unique_vins": 1,
       "new_vins": 0,
-      "discovery_vins": 0,
+      "discovery_vins": 1,
       "status": "success",
       "checks": [
         {
-          "at": "2026-11-29T03:59:46Z",
+          "at": "2026-11-29T04:01:21Z",
           "trigger": "push",
           "status": "success",
           "unique_vins": 1,
           "new_vins": 0,
-          "discovery_vins": 0,
+          "discovery_vins": 1,
           "errors": 0
         }
       ],
-      "reliability_started_at": "2026-11-29T03:59:46Z",
+      "reliability_started_at": "2026-11-29T04:01:21Z",
       "reliability": {
         "window_hours": 24,
         "scheduled_hours_observed": 0,
@@ -821,7 +835,7 @@
       "url": "https://www.parkplacemotorcars.com/inventory/certified-used-2023-volkswagen-arteon-sel-premium-r-line-awd-4dr-car-wvwtr7an2pe014856/",
       "scope": "Dealer inventory",
       "state": "MN",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": "2026-11-29T03:34:02Z",
       "errors": [
         {
@@ -845,6 +859,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -862,7 +885,7 @@
       "url": "https://www.readingvw.com/certified/Volkswagen/2023-Volkswagen-Arteon-Leesport-PA-317cb516ac181bdb9ee3abf578739f8a.htm",
       "scope": "Dealer inventory",
       "state": "PA",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": null,
       "errors": [
         {
@@ -886,6 +909,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -903,7 +935,7 @@
       "url": "https://www.hendrickgmccolumbia.com/inventory/used-2023-volkswagen-arteon-sel-r-line-awd-sedan-wvwar7an0pe001501/",
       "scope": "Dealer inventory",
       "state": "SC",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": "2026-11-29T03:34:02Z",
       "errors": [
         {
@@ -927,6 +959,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -944,7 +985,7 @@
       "url": "https://www.vwlenox.com/used/Volkswagen/2023-Volkswagen-Arteon-60565c1dac1853f68714c455d106e6e0.htm",
       "scope": "Dealer inventory",
       "state": "MA",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": null,
       "errors": [
         {
@@ -968,6 +1009,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -985,7 +1035,7 @@
       "url": "https://www.autonationhondamiamilakes.com/used/Volkswagen/2022-Volkswagen-Arteon-c055b30aac1812bef6ec80189c7918e7.htm",
       "scope": "Dealer inventory",
       "state": "FL",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": null,
       "errors": [
         {
@@ -1009,6 +1059,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -1026,7 +1085,7 @@
       "url": "https://www.vwthousandoaks.com/inventory/used-2022-volkswagen-arteon-2-0t-sel-r-line-awd-4d-sedan-wvwar7an3ne009511/",
       "scope": "Dealer inventory",
       "state": "CA",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": "2026-11-29T03:34:02Z",
       "errors": [
         {
@@ -1050,6 +1109,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -1067,8 +1135,8 @@
       "url": "https://www.baysidevw.com/inventory/used/volkswagen/arteon",
       "scope": "Dealer inventory",
       "state": "NY",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
-      "last_success_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
+      "last_success_at": "2026-11-29T04:01:21Z",
       "errors": [],
       "retrieved_listings": 3,
       "pages_checked": 3,
@@ -1080,6 +1148,15 @@
       "checks": [
         {
           "at": "2026-11-29T03:59:46Z",
+          "trigger": "push",
+          "status": "success",
+          "unique_vins": 1,
+          "new_vins": 0,
+          "discovery_vins": 1,
+          "errors": 0
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
           "trigger": "push",
           "status": "success",
           "unique_vins": 1,
@@ -1103,7 +1180,7 @@
       "url": "https://www.winnvwwoodlandhills.com/llm/inventory",
       "scope": "Dealer inventory",
       "state": "CA",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": null,
       "errors": [
         {
@@ -1127,6 +1204,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -1144,7 +1230,7 @@
       "url": "https://www.timmonsvw.com/llm/inventory",
       "scope": "Dealer inventory",
       "state": "CA",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": null,
       "errors": [
         {
@@ -1168,6 +1254,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -1185,7 +1280,7 @@
       "url": "https://www.tomwoodvolkswagen.com/sitemap.xml",
       "scope": "Dealer sitemap discovery",
       "state": "IN",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": "2026-11-29T03:34:02Z",
       "errors": [
         {
@@ -1213,6 +1308,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 2
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 2
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -1230,7 +1334,7 @@
       "url": "https://www.readingvw.com/sitemap.xml",
       "scope": "Dealer sitemap discovery",
       "state": "PA",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": "2026-11-29T03:34:02Z",
       "errors": [
         {
@@ -1254,6 +1358,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -1271,7 +1384,7 @@
       "url": "https://www.vwlenox.com/sitemap.xml",
       "scope": "Dealer sitemap discovery",
       "state": "MA",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": "2026-11-29T03:34:02Z",
       "errors": [
         {
@@ -1295,6 +1408,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -1312,7 +1434,7 @@
       "url": "https://www.hendrickcars.com/sitemap.xml",
       "scope": "Multi-state dealership network",
       "state": null,
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": "2026-11-29T03:34:02Z",
       "errors": [
         {
@@ -1336,6 +1458,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -1353,7 +1484,7 @@
       "url": "https://www.kbb.com/",
       "scope": "Dealer inventory",
       "state": null,
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": null,
       "errors": [
         "Manual valuation reference only. KBB terms prohibit systematic automated data extraction; no free licensed API configured."
@@ -1371,7 +1502,7 @@
       "url": "https://www.cars.com/",
       "scope": "Dealer inventory",
       "state": null,
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": null,
       "errors": [
         "Terms prohibit automated collection; search and vehicle-detail paths restricted by robots.txt."
@@ -1389,7 +1520,7 @@
       "url": "https://www.carfax.com/",
       "scope": "Dealer inventory",
       "state": null,
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": null,
       "errors": [
         "No licensed service-history feed. Reports may require access rights; no automated scraping or inferred maintenance records."
@@ -1407,7 +1538,7 @@
       "url": "https://www.flowvolvocarsgreensboro.com/used/Volkswagen/2023-Volkswagen-Arteon-ee3dffaeac18356e65a00d5832d2528b.htm",
       "scope": "Dealer inventory",
       "state": "NC",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
       "last_success_at": null,
       "errors": [
         {
@@ -1431,6 +1562,15 @@
           "new_vins": 0,
           "discovery_vins": 0,
           "errors": 1
+        },
+        {
+          "at": "2026-11-29T04:01:21Z",
+          "trigger": "push",
+          "status": "failed",
+          "unique_vins": 0,
+          "new_vins": 0,
+          "discovery_vins": 0,
+          "errors": 1
         }
       ],
       "reliability_started_at": "2026-11-29T03:59:46Z",
@@ -1445,31 +1585,31 @@
     },
     "tom-wood-group": {
       "name": "Tom Wood Honda group listing",
-      "url": "https://www.tomwoodhonda.com/viewdetails/cpo/wvwtr7an5pe016424/2023-volkswagen-arteon-4dr-car",
-      "scope": "Syndicated dealer-group listing; physical selling location unverified",
+      "url": "https://www.tomwoodhonda.com/inventory/used/volkswagen/arteon",
+      "scope": "Dealer-group inventory discovery; selling location unverified",
       "state": "IN",
-      "last_attempt_at": "2026-11-29T03:59:46Z",
-      "last_success_at": "2026-11-29T03:59:46Z",
+      "last_attempt_at": "2026-11-29T04:01:21Z",
+      "last_success_at": "2026-11-29T04:01:21Z",
       "errors": [],
-      "retrieved_listings": 1,
-      "pages_checked": 1,
-      "kind": "listing",
+      "retrieved_listings": 3,
+      "pages_checked": 3,
+      "kind": "inventory",
       "unique_vins": 1,
       "new_vins": 0,
-      "discovery_vins": 0,
+      "discovery_vins": 1,
       "status": "success",
       "checks": [
         {
-          "at": "2026-11-29T03:59:46Z",
+          "at": "2026-11-29T04:01:21Z",
           "trigger": "push",
           "status": "success",
           "unique_vins": 1,
           "new_vins": 0,
-          "discovery_vins": 0,
+          "discovery_vins": 1,
           "errors": 0
         }
       ],
-      "reliability_started_at": "2026-11-29T03:59:46Z",
+      "reliability_started_at": "2026-11-29T04:01:21Z",
       "reliability": {
         "window_hours": 24,
         "scheduled_hours_observed": 0,
@@ -1536,6 +1676,13 @@
       "pages_attempted": 23,
       "new_vins": 0,
       "status": "success"
+    },
+    {
+      "at": "2026-11-29T04:01:21Z",
+      "successful_observations": 9,
+      "pages_attempted": 27,
+      "new_vins": 0,
+      "status": "success"
     }
   ],
   "coverage": {
@@ -1544,7 +1691,7 @@
     "limitation": "This is a partial dealer-source watchlist, not an exhaustive US inventory feed. Blocked and unconfigured dealerships are not searched.",
     "configured_sources": 22,
     "healthy_sources": 4,
-    "proven_discovery_sources": 1,
+    "proven_discovery_sources": 4,
     "states": [
       "AZ",
       "IN",
